@@ -18,8 +18,7 @@ import (
 	"os"
 	"path/filepath"
 	"sync"
-
-	"github.com/beego/beego/v2/core/logs"
+	"fmt"
 )
 
 const (
@@ -51,13 +50,9 @@ func AddAPPStartHook(hf ...hookfunc) {
 // beego.Run("127.0.0.1:8089")
 func Run(params ...string) {
 
-	logs.Trace("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@")
-	logs.Trace("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@")
-	logs.Trace("@@@                               @@@")
-	logs.Trace("@@@ Run Beego Mobile Mind Version @@@")
-	logs.Trace("@@@                               @@@")
-	logs.Trace("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@")
-	logs.Trace("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@")
+	fmt.Println("\n:::::::::::::::::::::::::::")
+	fmt.Println("::> Mobile Mind version <::")
+	fmt.Println(":::::::::::::::::::::::::::\n")
 
 	if len(params) > 0 && params[0] != "" {
 		BeeApp.Run(params[0])
